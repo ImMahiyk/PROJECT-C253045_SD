@@ -1,6 +1,8 @@
 To-Do App
 What it does: Loads 10 tasks from the JSONPlaceholder API and lets you add, complete and delete tasks, with a "x of y completed" count and loading, error and empty states. Changes live in memory only; a refresh reloads from the API.
+
 API used: https://jsonplaceholder.typicode.com/todos?_limit=10
+
 Files:
 js/api.js: fetches the tasks and turns failures into readable error messages. Never touches the DOM.
 js/ui.js: builds and updates the HTML (list, count, messages, form). Never calls fetch.
