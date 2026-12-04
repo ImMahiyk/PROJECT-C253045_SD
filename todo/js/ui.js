@@ -1,4 +1,4 @@
-// ui.js: builds and updates the HTML. Nothing else. (No fetch here.)
+
 
 const listEl = document.getElementById("todo-list");
 const statusEl = document.getElementById("status");
@@ -37,7 +37,7 @@ export function renderCount(todos) {
   countEl.textContent = `${done} of ${todos.length} completed`;
 }
 
-// Rebuilds the whole list from the data. Call it after every change.
+
 export function renderTodos(todos, onToggle, onDelete) {
   listEl.innerHTML = "";
 
@@ -61,7 +61,7 @@ export function renderTodos(todos, onToggle, onDelete) {
 
     const title = document.createElement("span");
     title.className = "todo-title";
-    title.textContent = todo.title; // textContent keeps user input safe
+    title.textContent = todo.title; 
 
     const deleteBtn = document.createElement("button");
     deleteBtn.type = "button";
@@ -90,7 +90,7 @@ export function clearInput() {
   inputEl.focus();
 }
 
-// main.js passes in a function; ui.js hooks it to the form and hands it the typed title.
+
 export function bindForm(onSubmit) {
   formEl.addEventListener("submit", (event) => {
     event.preventDefault();
