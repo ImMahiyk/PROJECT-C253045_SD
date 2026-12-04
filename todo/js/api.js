@@ -1,4 +1,4 @@
-// api.js: talks to the API. Nothing else. (No document access here.)
+
 
 const API_URL = "https://jsonplaceholder.typicode.com/todos?_limit=10";
 
