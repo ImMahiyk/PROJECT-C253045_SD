@@ -1,4 +1,4 @@
-// main.js: the only file that connects api.js and ui.js.
+
 import { fetchTodos } from "./api.js";
 import {
   showLoading,
@@ -10,8 +10,8 @@ import {
   bindForm,
 } from "./ui.js";
 
-let todos = [];   // the data lives in memory only
-let nextId = 1000; // ids for new tasks (API ids are 1 to 10)
+let todos = [];   
+let nextId = 1000; 
 
 function render() {
   renderTodos(todos, handleToggle, handleDelete);
